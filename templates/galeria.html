@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria</title>
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+
+<div class="sidebar">
+    <h2>Sobre Nós</h2>
+    <p>
+        Bem-vindo ao Petshop "Melhor Amigo"!<br><br>
+        No Petshop "Melhor Amigo", nós entendemos que seu animal de estimação é
+        mais do que apenas um bichinho, é um membro especial da sua família. Com
+        isso em mente, estamos comprometidos em fornecer cuidados excepcionais e
+        serviços de alta qualidade para garantir que seu melhor amigo tenha uma vida
+        feliz e saudável.<br><br>
+
+        Com uma equipe dedicada e apaixonada por animais, nossos profissionais
+        treinados estão prontos para oferecer os melhores cuidados para o seu pet.
+        Desde serviços de tosa profissional, onde deixaremos seu animalzinho com um
+        visual impecável, até a limpeza e higienização completa, proporcionamos um
+        ambiente seguro e tranquilo para que seu amigo se sinta confortável durante
+        todo o processo.<br><br>
+
+        Sabemos que a alimentação é fundamental para a saúde do seu pet, por isso
+        oferecemos uma ampla variedade de rações de alta qualidade e alimentos
+        balanceados, adaptados às necessidades individuais de cada animal. Nossos
+        especialistas estão disponíveis para fornecer orientação personalizada e ajudá-lo
+        a escolher a melhor opção para o seu amiguinho.<br><br>
+
+        No Petshop "Melhor Amigo", também acreditamos na importância da
+        socialização e diversão para o bem-estar dos animais. Por isso, oferecemos
+        momentos especiais de brincadeiras e interação em nosso espaço dedicado,
+        garantindo que seu pet se divirta e faça novos amigos. Além disso, temos uma
+        ampla variedade de brinquedos e acessórios para enriquecer a vida do seu
+        animalzinho.<br><br>
+
+        Nossa galeria de fotos é o reflexo do nosso amor e cuidado pelos animais. Lá,
+        você poderá ver alguns dos adoráveis clientes que já passaram pelo nosso
+        petshop.<br><br>
+
+        Estamos ansiosos para conhecê-lo e ao seu melhor amigo! Entre em contato
+        conosco por telefone, e-mail ou através do nosso formulário de contato. Seu pet
+        merece o melhor!
+    </p>
+</div>
+
+<body>
+     <header class="cabecalho">
+    <div class="logo">Petshop</div>
+    <h1 class="titulo">Melhor Amigo</h1>
+    <p class="info">Tosa|Limpeza|Venda de rações</p>
+    <a class="bots" href="/produtos">Ver produtos</a>
+    <a class="bots" href="/">Home</a>
+  </header>
+
+  <div class="galeria">
+  <article class="gale">
+    <div class="foteca"><img src="../static/img/gato1.jpg" alt="Gato 1"></div>
+    <div class="foteca"><img src="../static/img/gato2.jpg" alt="Gato 2"></div>
+    <div class="foteca"><img src="../static/img/gato3.jpg" alt="Gato 3"></div>
+    <div class="foteca"><img src="../static/img/gato4.jpg" alt="Gato 4"></div>
+    <div class="foteca"><img src="../static/img/gato5.jpg" alt="Gato 5"></div>
+    <div class="foteca"><img src="../static/img/gato6.jpg" alt="Gato 6"></div>
+    <div class="foteca"><img src="../static/img/cachorro2.jpg" alt="Cachorro 2"></div>
+    <div class="foteca"><img src="../static/img/cachorro3.jpg" alt="Cachorro 3"></div>
+    <div class="foteca"><img src="../static/img/cachorro4.avif" alt="Cachorro 4"></div>
+    <div class="foteca"><img src="../static/img/cachorro5.jpg" alt="Cachorro 5"></div>
+    <div class="foteca"><img src="../static/img/cachorro6.jpg" alt="Cachorro 6"></div>
+    <div class="foteca"><img src="../static/img/gato2.jpg" alt="gato 2"></div>
+  </article>
+</div>
+
+<div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Visualizador de imagem">
+  <button class="lb-close" aria-label="Fechar">✕</button>
+  <button class="lb-prev" aria-label="Imagem anterior">‹</button>
+  <div class="lb-content">
+    <img id="lb-img" src="" alt="">
+    <p id="lb-caption" class="lb-caption"></p>
+  </div>
+  <button class="lb-next" aria-label="Próxima imagem">›</button>
+</div>
+
+
+  <footer class="ma-footer">
+  <div class="ma-container">
+    <div class="ma-brand">
+      <svg class="ma-logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <path d="M14 22c-4 0-7 3-7 7s3 7 7 7 7-3 7-7-3-7-7-7zM50 22c4 0 7 3 7 7s-3 7-7 7-7-3-7-7 3-7 7-7zM22 8c-3 0-6 2-6 5s3 5 6 5 6-2 6-5-3-5-6-5zM42 8c3 0 6 2 6 5s-3 5-6 5-6-2-6-5 3-5 6-5zM32 28c-9 0-18 7-18 16 0 9 9 12 18 12s18-3 18-12c0-9-9-16-18-16z"/>
+      </svg>
+      <div>
+        <h3>Melhor Amigo</h3>
+        <p class="ma-tagline">Tudo para o bem-estar do seu pet</p>
+      </div>
+    </div>
+
+    <div class="ma-columns">
+      <div class="ma-col">
+        <h4>Contato</h4>
+        <p>Av. Exemplo, 123 — Salvador, BA</p>
+        <p>Telefone: (71) 99999-9999</p>
+        <p>Email: contato@melhoramigo.com.br</p>
+      </div>
+
+      <div class="ma-col">
+        <h4>Horário</h4>
+        <p>Seg — Sex: 8:00 — 19:00</p>
+        <p>Sáb: 8:00 — 13:00</p>
+        <p>Dom: Fechado</p>
+        <div class="ma-social">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ma-bottom">
+    <p>© <span id="ma-year"></span> Melhor Amigo — Todos os direitos reservados.</p>
+    <nav class="ma-policy">
+      <a href="/privacidade">Política de Privacidade</a>
+      <a href="/termos">Termos de Uso</a>
+    </nav>
+  </div>
+</footer>
+<script>
+  (function(){
+    const thumbs = Array.from(document.querySelectorAll('.foteca img'));
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lb-img');
+    const lbCaption = document.getElementById('lb-caption');
+    const btnClose = document.querySelector('.lb-close');
+    const btnPrev = document.querySelector('.lb-prev');
+    const btnNext = document.querySelector('.lb-next');
+
+    let currentIndex = -1;
+
+    // abre lightbox na imagem clicada
+    thumbs.forEach((img, idx) => {
+      img.addEventListener('click', () => openAt(idx));
+      // permitir abrir com Enter quando focada
+      img.parentElement.tabIndex = 0;
+      img.parentElement.addEventListener('keydown', (e) => {
+        if(e.key === 'Enter') openAt(idx);
+      });
+    });
+
+    function openAt(idx){
+      const img = thumbs[idx];
+      if(!img) return;
+      currentIndex = idx;
+      lbImg.src = img.src;
+      lbImg.alt = img.alt || '';
+      lbCaption.textContent = img.alt || '';
+      lightbox.setAttribute('aria-hidden','false');
+      document.body.style.overflow = 'hidden'; // trava scroll do fundo
+      // foco no lightbox para teclado
+      btnClose.focus();
+    }
+
+    function closeLB(){
+      lightbox.setAttribute('aria-hidden','true');
+      lbImg.src = '';
+      lbImg.alt = '';
+      document.body.style.overflow = '';
+      currentIndex = -1;
+    }
+
+    function showPrev(){
+      if(currentIndex <= 0) currentIndex = thumbs.length - 1;
+      else currentIndex--;
+      updateLB();
+    }
+    function showNext(){
+      if(currentIndex >= thumbs.length - 1) currentIndex = 0;
+      else currentIndex++;
+      updateLB();
+    }
+    function updateLB(){
+      const img = thumbs[currentIndex];
+      lbImg.src = img.src;
+      lbImg.alt = img.alt || '';
+      lbCaption.textContent = img.alt || '';
+    }
+
+    // eventos dos botões
+    btnClose.addEventListener('click', closeLB);
+    btnPrev.addEventListener('click', showPrev);
+    btnNext.addEventListener('click', showNext);
+
+    // fechar clicando fora da imagem (no overlay)
+    lightbox.addEventListener('click', (e) => {
+      if(e.target === lightbox) closeLB();
+    });
+
+    // teclado: ESC fecha, setas navegam
+    document.addEventListener('keydown', (e) => {
+      if(lightbox.getAttribute('aria-hidden') === 'false'){
+        if(e.key === 'Escape') closeLB();
+        if(e.key === 'ArrowLeft') showPrev();
+        if(e.key === 'ArrowRight') showNext();
+      }
+    });
+  })();
+</script>
+</body>
+</html>

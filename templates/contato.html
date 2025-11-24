@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatos</title>
+    <link rel="stylesheet" href="../static/style.css">
+    <script>
+  function confirmarCadastro() {
+      alert("Cadastro realizado com sucesso!");
+  }
+</script>
+
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>Sobre Nós</h2>
+    <p>
+        Bem-vindo ao Petshop "Melhor Amigo"!<br><br>
+        No Petshop "Melhor Amigo", nós entendemos que seu animal de estimação é
+        mais do que apenas um bichinho, é um membro especial da sua família. Com
+        isso em mente, estamos comprometidos em fornecer cuidados excepcionais e
+        serviços de alta qualidade para garantir que seu melhor amigo tenha uma vida
+        feliz e saudável.<br><br>
+
+        Com uma equipe dedicada e apaixonada por animais, nossos profissionais
+        treinados estão prontos para oferecer os melhores cuidados para o seu pet.
+        Desde serviços de tosa profissional, onde deixaremos seu animalzinho com um
+        visual impecável, até a limpeza e higienização completa, proporcionamos um
+        ambiente seguro e tranquilo para que seu amigo se sinta confortável durante
+        todo o processo.<br><br>
+
+        Sabemos que a alimentação é fundamental para a saúde do seu pet, por isso
+        oferecemos uma ampla variedade de rações de alta qualidade e alimentos
+        balanceados, adaptados às necessidades individuais de cada animal. Nossos
+        especialistas estão disponíveis para fornecer orientação personalizada e ajudá-lo
+        a escolher a melhor opção para o seu amiguinho.<br><br>
+
+        No Petshop "Melhor Amigo", também acreditamos na importância da
+        socialização e diversão para o bem-estar dos animais. Por isso, oferecemos
+        momentos especiais de brincadeiras e interação em nosso espaço dedicado,
+        garantindo que seu pet se divirta e faça novos amigos. Além disso, temos uma
+        ampla variedade de brinquedos e acessórios para enriquecer a vida do seu
+        animalzinho.<br><br>
+
+        Nossa galeria de fotos é o reflexo do nosso amor e cuidado pelos animais. Lá,
+        você poderá ver alguns dos adoráveis clientes que já passaram pelo nosso
+        petshop.<br><br>
+
+        Estamos ansiosos para conhecê-lo e ao seu melhor amigo! Entre em contato
+        conosco por telefone, e-mail ou através do nosso formulário de contato. Seu pet
+        merece o melhor!
+    </p>
+</div>
+     <header class="cabecalho">
+    <div class="logo">Petshop</div>
+    <h1 class="titulo">Melhor Amigo</h1>
+    <p class="info">Tosa|Limpeza|Venda de rações</p>
+    <a class="bots" href="/produtos">Ver produtos</a>
+    <a class="bots" href="/">Home</a>
+  </header>
+
+   <section class="contato-container">
+        <form class="contato-form" action="/enviar" method="post">
+        <h2>Fale Conosco</h2>
+
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="(xx) xxxxx-xxxx">
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+
+        <button type="submit">Enviar Mensagem</button>
+      </form>
+    </section>
+
+    <section class="newsletter-container">
+    <h2>Receba novidades e promoções</h2>
+    <p>Cadastre seu e-mail para receber ofertas especiais e notícias sobre nossos serviços.</p>
+
+    <form action="/cadastrar_newsletter" method="post" class="newsletter-form" onsubmit="confirmarCadastro()">
+    <input type="email" name="email_news" placeholder="Digite seu e-mail" required>
+    <button class="verde" type="submit">Cadastrar</button>
+</form>
+
+</section>
+
+
+  <footer class="ma-footer">
+  <div class="ma-container">
+    <div class="ma-brand">
+      <svg class="ma-logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <path d="M14 22c-4 0-7 3-7 7s3 7 7 7 7-3 7-7-3-7-7-7zM50 22c4 0 7 3 7 7s-3 7-7 7-7-3-7-7 3-7 7-7zM22 8c-3 0-6 2-6 5s3 5 6 5 6-2 6-5-3-5-6-5zM42 8c3 0 6 2 6 5s-3 5-6 5-6-2-6-5 3-5 6-5zM32 28c-9 0-18 7-18 16 0 9 9 12 18 12s18-3 18-12c0-9-9-16-18-16z"/>
+      </svg>
+      <div>
+        <h3>Melhor Amigo</h3>
+        <p class="ma-tagline">Tudo para o bem-estar do seu pet</p>
+      </div>
+    </div>
+
+    <div class="ma-columns">
+      <div class="ma-col">
+        <h4>Contato</h4>
+        <p>Av. Exemplo, 123 — Salvador, BA</p>
+        <p>Telefone: (71) 99999-9999</p>
+        <p>Email: contato@melhoramigo.com.br</p>
+      </div>
+
+      <div class="ma-col">
+        <h4>Horário</h4>
+        <p>Seg — Sex: 8:00 — 19:00</p>
+        <p>Sáb: 8:00 — 13:00</p>
+        <p>Dom: Fechado</p>
+        <div class="ma-social">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ma-bottom">
+    <p>© <span id="ma-year"></span> Melhor Amigo — Todos os direitos reservados.</p>
+    <nav class="ma-policy">
+      <a href="/privacidade">Política de Privacidade</a>
+      <a href="/termos">Termos de Uso</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
